@@ -1,2 +1,3 @@
-Deployment checklist
-1. Run app tests
+deployment.txt
+1. Run unit test
+2, verify application health
