@@ -1,0 +1,4 @@
+deployment.txt
+1. Run unit test
+2, verify application health
+3. check application logs
