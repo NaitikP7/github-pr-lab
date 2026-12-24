@@ -1,2 +1,3 @@
 Monitoring Setup
 Monitor CPU usage
+Monitor memory usage
